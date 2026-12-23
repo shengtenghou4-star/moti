@@ -1,0 +1,20 @@
+{
+  "slug": "moti",
+  "check": "localMetrics",
+  "files": {
+    ".hf/README.md": "README.md",
+    "index.html": "index.html",
+    "manifest.webmanifest": "manifest.webmanifest",
+    "icon-180.png": "icon-180.png",
+    "icon-192.png": "icon-192.png",
+    "icon-512.png": "icon-512.png",
+    "sw.js": "sw.js",
+    "py-worker.js": "py-worker.js",
+    "py/pyodide.asm.wasm": "py/pyodide.asm.wasm",
+    "py/pyodide.asm.js": "py/pyodide.asm.js",
+    "py/pyodide.js": "py/pyodide.js",
+    "py/pyodide-lock.json": "py/pyodide-lock.json",
+    "py/python_stdlib.zip": "py/python_stdlib.zip",
+    ".hf/counts.js": "counts.js"
+  }
+}
